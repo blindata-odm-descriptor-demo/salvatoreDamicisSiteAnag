@@ -1,0 +1,19 @@
+{
+  "dataProductDescriptor" : "1.0.0",
+  "info" : {
+    "fullyQualifiedName" : "urn:dpds:crifPlayground:dataproducts:salvatoreDamicisSiteAnag:1",
+    "domain" : "salvatoredamicisRetail",
+    "name" : "salvatoreDamicisSiteAnag",
+    "displayName" : "Salvatore Damicis Site Anag",
+    "description" : "Data Product that manages Site master data",
+    "version" : "1.0.0",
+    "owner" : {
+      "id" : "salvatore.damicis@quantyca.it",
+      "name" : "Salvatore D'amicis"
+    }
+  },
+  "interfaceComponents" : {
+    "inputPorts" : [ ],
+    "outputPorts" : [ ]
+  }
+}
